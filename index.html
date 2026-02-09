@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday ✨</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+
+      /* Background image + overlay */
+      background:
+        linear-gradient(
+          rgba(0, 0, 0, 0.6),
+          rgba(0, 0, 0, 0.8)
+        ),
+        url("likhatatam.png");
+
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+
+      overflow: hidden; /* IMPORTANT for floating flowers */
+    }
+
+    /* 🌸 Floating flowers */
+    .flowers {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .flower {
+      position: absolute;
+      top: -10vh;
+      font-size: clamp(18px, 4vw, 28px);
+      opacity: 0.85;
+      animation: fall linear infinite;
+    }
+
+    .flower:nth-child(1) { left: 10%; animation-duration: 12s; }
+    .flower:nth-child(2) { left: 25%; animation-duration: 16s; }
+    .flower:nth-child(3) { left: 40%; animation-duration: 14s; }
+    .flower:nth-child(4) { left: 55%; animation-duration: 18s; }
+    .flower:nth-child(5) { left: 70%; animation-duration: 15s; }
+    .flower:nth-child(6) { left: 85%; animation-duration: 20s; }
+
+    @keyframes fall {
+      from {
+        transform: translateY(-10vh) rotate(0deg);
+      }
+      to {
+        transform: translateY(110vh) rotate(360deg);
+      }
+    }
+
+    /* Card */
+    .card {
+      position: relative;
+      z-index: 2; /* above flowers */
+      width: 100%;
+      max-width: 800px;
+      padding: 24px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+      text-align: center;
+    }
+
+    h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.6rem, 5vw, 2.3rem);
+      margin-bottom: 8px;
+    }
+
+    h4 {
+      font-weight: 400;
+      font-size: clamp(1rem, 4vw, 1.2rem);
+      margin-top: 0;
+      color: #ffd6ff;
+    }
+
+    .divider {
+      width: 70px;
+      height: 3px;
+      background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+      margin: 20px auto;
+      border-radius: 2px;
+    }
+
+    p {
+      font-size: clamp(0.95rem, 3.5vw, 1.05rem);
+      line-height: 1.7;
+      color: #f1f1f1;
+      margin: 14px 0;
+    }
+
+    .highlight {
+      color: #ffcad4;
+      font-weight: 500;
+    }
+
+    .footer {
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: #dcdcdc;
+    }
+
+    .heart {
+      color: #ff4d6d;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 20px 16px;
+        border-radius: 16px;
+      }
+      body {
+        background-position: center top;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating flowers -->
+  <div class="flowers">
+    <span class="flower">🌸</span>
+    <span class="flower">🌺</span>
+    <span class="flower">🌼</span>
+    <span class="flower">🌸</span>
+    <span class="flower">🌷</span>
+    <span class="flower">🌺</span>
+  </div>
+
+  <div class="card">
+    <h3>Happy Birthday likha tatam 🎂🥳</h3>
+    <h4>To the dancer who inspired me to start dancing again</h4>
+
+    <div class="divider"></div>
+
+    <p>
+      Today isn’t just your birthday — it’s a reminder of how beautifully you exist.
+      The way you move, the way you feel the music, the way you tell stories with music…
+      it inspires more hearts than you’ll ever know.
+    </p>
+
+    <p>
+      First time I saw your group's dance on Dance Plus show and at that moment in your
+      audition round I just became your fan 🥹  
+      I became a fan of your group but you caught my eyes.
+      You have a beautiful face with a beautiful smile ☺️  
+      Your dance is not just steps, it’s <span class="highlight">emotion</span>.
+      Thank you for giving people courage, comfort, and magic through your art 👉🏻👈🏻
+    </p>
+
+    <p>
+      May this year bring you stronger wings, brighter stages, and endless reasons to smile.
+      Keep dancing — the world needs your light.
+      Hope you achieve all the things you wanted and be happy always 😁
+    </p>
+
+    <div class="footer">
+      Made with admiration and respect <span class="heart">♥</span>
+    </div>
+  </div>
+
+</body>
+</html>
+
